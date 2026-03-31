@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "mutatingitems",
+  "version": "${version}",
+  "name": "Mutating Items",
+  "description": "Inventory items mutate into random items on a timer.",
+  "authors": [
+    "Mutating Items Mod"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.mutatingitems.fabric.MutatingItemsFabric"
+    ],
+    "modmenu": [
+      "dev.mutatingitems.fabric.MutatingItemsModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "architectury": ">=13.0.0",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

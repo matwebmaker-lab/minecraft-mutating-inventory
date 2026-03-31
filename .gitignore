@@ -1,0 +1,12 @@
+.gradle/
+build/
+out/
+run/
+runs/
+.idea/
+*.iml
+classes/
+bin/
+*.log
+_ref_*/
+!gradle/wrapper/gradle-wrapper.jar

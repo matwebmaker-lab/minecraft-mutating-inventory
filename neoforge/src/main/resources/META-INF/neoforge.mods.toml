@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+
+license = "MIT"
+
+[[mods]]
+modId = "mutatingitems"
+version = "${version}"
+displayName = "Mutating Items"
+authors = "Mutating Items Mod"
+description = '''Inventory items mutate into random items on a timer.'''
+
+[[dependencies.mutatingitems]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mutatingitems]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mutatingitems]]
+modId = "architectury"
+mandatory = true
+versionRange = "[13.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

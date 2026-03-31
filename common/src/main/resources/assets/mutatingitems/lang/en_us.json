@@ -1,0 +1,13 @@
+{
+  "mutatingitems.config.title": "Mutating Items",
+  "mutatingitems.config.category.general": "General",
+  "mutatingitems.config.mutationIntervalSeconds": "Mutation interval (seconds)",
+  "mutatingitems.config.hotbarOnly": "Hotbar only",
+  "mutatingitems.config.mutateOffHand": "Include off-hand",
+  "mutatingitems.config.enableVisualFeedback": "Visual feedback (particles & sound)",
+  "mutatingitems.config.respectCreative": "Skip creative mode players",
+  "mutatingitems.config.randomizeStackSize": "Random stack size (1 to max stack)",
+  "mutatingitems.config.showMutationCountdown": "Show countdown timer (top-right HUD)",
+  "mutatingitems.config.itemBlacklist": "Extra item blacklist (resource IDs)",
+  "mutatingitems.hud.countdown": "Next mutation: %s"
+}
